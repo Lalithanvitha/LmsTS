@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_user_service\\src\\config\\.f9f135b1c51f45889afdb3dcf4023f62f34ba6da-audit.json",
+    "files": [
+        {
+            "date": 1783428369583,
+            "name": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_user_service\\src\\config\\error-2026-07-07.log",
+            "hash": "32489b24bfb1c4db40bcb1aa05b44f1fe1e9dbc4f97eca05908abc5a377ef30e"
+        },
+        {
+            "date": 1783492686079,
+            "name": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_user_service\\src\\config\\error-2026-07-08.log",
+            "hash": "ac7aa0005025bfc96088e6b27d07f374b5a85827b4445410838302083047cfcb"
+        }
+    ],
+    "hashType": "sha256"
+}

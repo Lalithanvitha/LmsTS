@@ -1,0 +1,323 @@
+To start with TypeScript, you can learn it in 3 stages:
+
+1. Setup
+2. Basic syntax
+3. Using it in projects (Node.js/React)
+
+---
+
+# 1. Install TypeScript
+
+First check Node.js:
+
+```bash id="bq8c78"
+node -v
+npm -v
+```
+
+Then install TypeScript globally:
+
+```bash id="jlwmz4"
+npm install -g typescript
+```
+
+Check version:
+
+```bash id="yvg6lb"
+tsc -v
+```
+
+---
+
+# 2. Create Your First TypeScript Project
+
+Create folder:
+
+```bash id="a61k0k"
+mkdir ts-demo
+cd ts-demo
+```
+
+Initialize npm:
+
+```bash id="7vg6rm"
+npm init -y
+```
+
+Initialize TypeScript:
+
+```bash id="2lwykp"
+tsc --init
+```
+
+This creates:
+
+```bash id="i4wfl0"
+tsconfig.json
+```
+
+---
+
+# 3. Create First File
+
+Create:
+
+```bash id="jlwmrw"
+index.ts
+```
+
+Example:
+
+```ts id="8l0f1q"
+const name: string = "Anvitha";
+
+console.log(name);
+```
+
+---
+
+# 4. Compile TypeScript
+
+Run:
+
+```bash id="kpzjlwm"
+tsc index.ts
+```
+
+Generated:
+
+```bash id="2rqqsb"
+index.js
+```
+
+Run JS:
+
+```bash id="r9s8ph"
+node index.js
+```
+
+---
+
+# 5. Important TypeScript Types
+
+## String
+
+```ts id="31q6sz"
+let name: string = "Anvitha";
+```
+
+## Number
+
+```ts id="m2zxvq"
+let age: number = 22;
+```
+
+## Boolean
+
+```ts id="q7zsqk"
+let isAdmin: boolean = true;
+```
+
+## Array
+
+```ts id="pl72x4"
+let numbers: number[] = [1, 2, 3];
+```
+
+## Object
+
+```ts id="vjlwm0"
+let user: {
+  name: string;
+  age: number;
+};
+```
+
+---
+
+# 6. Functions
+
+```ts id="p4j0u4"
+function add(a: number, b: number): number {
+  return a + b;
+}
+```
+
+---
+
+# 7. Interfaces
+
+Very important in TypeScript.
+
+```ts id="m53nkt"
+interface Employee {
+  id: number;
+  name: string;
+}
+```
+
+Usage:
+
+```ts id="5zk8nt"
+const emp: Employee = {
+  id: 1,
+  name: "Anvitha"
+};
+```
+
+---
+
+# 8. Classes
+
+```ts id="6a7hcl"
+class User {
+  name: string;
+
+  constructor(name: string) {
+    this.name = name;
+  }
+}
+```
+
+---
+
+# 9. Run TypeScript Directly
+
+Install:
+
+```bash id="jlwm2f"
+npm install -D ts-node
+```
+
+Run:
+
+```bash id="r13zk7"
+npx ts-node index.ts
+```
+
+No need to compile manually.
+
+---
+
+# 10. Folder Structure for Backend
+
+For Node.js + Express:
+
+```bash id="jlwmqr"
+project/
+│
+├── src/
+│   ├── routes/
+│   ├── controllers/
+│   ├── services/
+│   └── server.ts
+│
+├── package.json
+├── tsconfig.json
+```
+
+---
+
+# 11. Express + TypeScript Setup
+
+Install:
+
+```bash id="8q0n0j"
+npm install express
+npm install -D typescript ts-node nodemon @types/node @types/express
+```
+
+Simple server:
+
+```ts id="qz8jcb"
+import express from "express";
+
+const app = express();
+
+app.get("/", (req, res) => {
+  res.send("Hello TypeScript");
+});
+
+app.listen(3000, () => {
+  console.log("Server running");
+});
+```
+
+Run:
+
+```bash id="jlwmxv"
+npx ts-node src/server.ts
+```
+
+---
+
+# 12. Why TypeScript is Popular
+
+| JavaScript          | TypeScript            |
+| ------------------- | --------------------- |
+| Dynamic typing      | Static typing         |
+| More runtime errors | Early error detection |
+| Hard for large apps | Better scalability    |
+| Less autocomplete   | Excellent IDE support |
+
+---
+
+# 13. Best Learning Path
+
+Learn in this order:
+
+1. Basic Types
+2. Functions
+3. Arrays & Objects
+4. Interfaces
+5. Classes
+6. Generics
+7. Async/Await
+8. Modules
+9. Express + TypeScript
+10. React + TypeScript
+
+---
+
+# 14. Since You Know Node.js Already
+
+You can directly convert your Leave Management System into TypeScript.
+
+Example conversion:
+
+## JavaScript
+
+```js id="wntj7r"
+const express = require("express");
+```
+
+## TypeScript
+
+```ts id="6z4t25"
+import express from "express";
+```
+
+And:
+
+```js id="5s9qvk"
+req.body.name
+```
+
+becomes typed:
+
+```ts id="g0r0nm"
+req.body.name as string
+```
+
+---
+
+# 15. Recommended Practice Projects
+
+* Todo API
+* Authentication API
+* Leave Management System
+* Blog API
+* Expense Tracker
+* Court Data Fetcher
+
+These match the backend projects you’re already building.

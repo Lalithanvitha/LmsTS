@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_leave_service\\src\\config\\.ad069a7e6085c286c13e08bc076a8d25b9f2bee5-audit.json",
+    "files": [
+        {
+            "date": 1783347860692,
+            "name": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_leave_service\\src\\config\\combined-2026-07-06.log",
+            "hash": "b635f66833cfc9a047125ac388389c3492987548ebe591a3aafe0e346ecd0015"
+        },
+        {
+            "date": 1783403634434,
+            "name": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_leave_service\\src\\config\\combined-2026-07-07.log",
+            "hash": "cb3e91370c702d78ca9a719959122ff22da88affb5fe38a64eddfcc55790b801"
+        },
+        {
+            "date": 1783490870662,
+            "name": "C:\\Users\\Dell Vostro 5100\\Desktop\\Anv\\TS_learning\\work\\lms_leave_service\\src\\config\\combined-2026-07-08.log",
+            "hash": "caf80000ec7b38a245f9bf3cceee746f74c43c8b389ad2f1211733f1c57a20be"
+        }
+    ],
+    "hashType": "sha256"
+}

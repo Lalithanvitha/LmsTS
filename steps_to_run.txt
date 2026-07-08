@@ -1,0 +1,623 @@
+Installing typescript
+1)cd folder_name
+2)npm init -y (creates package.json)
+3)npm install typescript --save-dev
+4)npx tsc --init  (Creates:tsconfig.json)
+5)Create File index.ts
+6)Write Code
+let username: string = "Anvitha";
+console.log(username);
+7)Compile: npx tsc  (Generated:index.js)
+8)node index.js (Output:Anvitha)
+
+npm install --save-dev \                                       
+>> typescript \
+>> ts-node \
+>> tsx \
+>> nodemon \
+>> @types/node \
+>> @types/express \
+>> @types/http-errors \
+>> @types/jsonwebtoken \
+>> @types/bcrypt \
+>> @types/cors \
+>> @types/morgan \
+>> @types/multer    //in bash not powershell 
+
+npx tsc --init
+# What is TypeScript?
+
+[TypeScript Official Website](https://www.typescriptlang.org/?utm_source=chatgpt.com)
+
+TypeScript is a programming language built on top of JavaScript.
+
+It adds:
+
+* **Types**
+* Better error checking
+* Better editor support
+* Features for large applications
+
+TypeScript code finally gets converted into normal JavaScript.
+
+So browsers and Node.js do **not** run TypeScript directly.
+
+They run the compiled JavaScript.
+
+---
+
+# Simple Analogy
+
+Think like this:
+
+| Language   | Meaning                     |
+| ---------- | --------------------------- |
+| JavaScript | Normal notebook             |
+| TypeScript | Notebook with spell checker |
+
+JavaScript allows many mistakes silently.
+
+TypeScript warns you before running the code.
+
+---
+
+# Why TypeScript Was Created
+
+JavaScript becomes difficult in:
+
+* large projects
+* teamwork
+* backend APIs
+* React applications
+
+Common problems:
+
+* wrong data types
+* undefined errors
+* function misuse
+* difficult debugging
+
+TypeScript solves many of these during development.
+
+---
+
+# JavaScript vs TypeScript
+
+| Feature        | JavaScript         | TypeScript      |
+| -------------- | ------------------ | --------------- |
+| Type checking  | No                 | Yes             |
+| Compilation    | Not needed         | Needed          |
+| Errors caught  | Runtime            | Compile time    |
+| IDE support    | Basic              | Excellent       |
+| Learning curve | Easier             | Slightly harder |
+| Large apps     | Harder to maintain | Easier          |
+
+---
+
+# Example Difference
+
+## JavaScript
+
+```js id="4wb5oz"
+let age = 25;
+
+age = "hello"; // allowed
+```
+
+No error.
+
+---
+
+## TypeScript
+
+```ts id="i0r1e4"
+let age: number = 25;
+
+age = "hello"; // Error
+```
+
+TypeScript prevents mistakes.
+
+---
+
+# How TypeScript Works
+
+## Step 1 — Write `.ts` file
+
+```ts id="scx9gg"
+let name: string = "Anvitha";
+```
+
+---
+
+## Step 2 — Compile
+
+```bash id="0x5hr6"
+npx tsc
+```
+
+---
+
+## Step 3 — JavaScript generated
+
+```js id="75s5kr"
+let name = "Anvitha";
+```
+
+---
+
+# Setting Up TypeScript Practically
+
+# Step 1: Create Folder
+
+```bash id="t1ghg7"
+mkdir ts-learning
+cd ts-learning
+```
+
+---
+
+# Step 2: Initialize Node Project
+
+```bash id="a77jrc"
+npm init -y
+```
+
+Creates `package.json`.
+
+---
+
+# Step 3: Install TypeScript
+
+```bash id="90yqgw"
+npm install typescript --save-dev
+```
+
+---
+
+# Step 4: Initialize TypeScript
+
+```bash id="6t0wpo"
+npx tsc --init
+```
+
+Creates:
+
+```txt id="l1sn2w"
+tsconfig.json
+```
+
+---
+
+# Step 5: Create File
+
+Create:
+
+```txt id="wy3ot9"
+index.ts
+```
+
+---
+
+# Step 6: Write Code
+
+```ts id="4q2vwo"
+let username: string = "Anvitha";
+
+console.log(username);
+```
+
+---
+
+# Step 7: Compile
+
+```bash id="rslwb8"
+npx tsc
+```
+
+Generated:
+
+```txt id="z0q44y"
+index.js
+```
+
+---
+
+# Step 8: Run
+
+```bash id="m5pwgt"
+node index.js
+```
+
+Output:
+
+```txt id="l7fpm2"
+Anvitha
+```
+
+---
+
+# Learn TypeScript Practically
+
+# 1. Variables and Types
+
+## JavaScript
+
+```js id="rm68ut"
+let price = 100;
+```
+
+---
+
+## TypeScript
+
+```ts id="l9dqre"
+let price: number = 100;
+```
+
+---
+
+# Common Types
+
+| Type      | Example     |
+| --------- | ----------- |
+| string    | `"hello"`   |
+| number    | `25`        |
+| boolean   | `true`      |
+| any       | anything    |
+| null      | `null`      |
+| undefined | `undefined` |
+
+---
+
+# Practice
+
+```ts id="6mpxkl"
+let username: string = "Ram";
+let age: number = 22;
+let isAdmin: boolean = false;
+```
+
+---
+
+# 2. Functions
+
+## JavaScript
+
+```js id="2vt7jc"
+function add(a, b) {
+  return a + b;
+}
+```
+
+---
+
+## TypeScript
+
+```ts id="g7ttv0"
+function add(a: number, b: number): number {
+  return a + b;
+}
+```
+
+### Meaning
+
+```ts id="52ec8p"
+a: number
+```
+
+parameter type
+
+```ts id="g6i4ui"
+): number
+```
+
+return type
+
+---
+
+# Practice
+
+```ts id="b2dmhm"
+function greet(name: string): string {
+  return "Hello " + name;
+}
+
+console.log(greet("Anvitha"));
+```
+
+---
+
+# 3. Arrays
+
+## JavaScript
+
+```js id="3zjlwm"
+let nums = [1, 2, 3];
+```
+
+---
+
+## TypeScript
+
+```ts id="mbe2h0"
+let nums: number[] = [1, 2, 3];
+```
+
+---
+
+# Practice
+
+```ts id="ye4swo"
+let fruits: string[] = ["apple", "mango"];
+
+fruits.push("banana");
+```
+
+Error:
+
+```ts id="4xy9gx"
+fruits.push(10);
+```
+
+---
+
+# 4. Objects
+
+## JavaScript
+
+```js id="yvc74j"
+let user = {
+  name: "Ram",
+  age: 22
+};
+```
+
+---
+
+## TypeScript
+
+```ts id="dsh5fk"
+let user: {
+  name: string;
+  age: number;
+} = {
+  name: "Ram",
+  age: 22
+};
+```
+
+---
+
+# Better Way → Type Alias
+
+```ts id="snp4dn"
+type User = {
+  name: string;
+  age: number;
+};
+```
+
+Use it:
+
+```ts id="3g3ifn"
+let user: User = {
+  name: "Ram",
+  age: 22
+};
+```
+
+---
+
+# 5. Optional Properties
+
+```ts id="2cru5t"
+type User = {
+  name: string;
+  age?: number;
+};
+```
+
+`?` means optional.
+
+---
+
+# 6. Interfaces
+
+Alternative to type.
+
+```ts id="b05eoq"
+interface User {
+  name: string;
+  age: number;
+}
+```
+
+---
+
+# 7. Union Types
+
+Variable can store multiple types.
+
+```ts id="x9ebqo"
+let value: string | number;
+
+value = "hello";
+value = 10;
+```
+
+---
+
+# 8. Any Type
+
+```ts id="e98vyo"
+let data: any = 10;
+
+data = "hello";
+data = true;
+```
+
+Avoid using too much `any`.
+
+It disables type safety.
+
+---
+
+# 9. Type Inference
+
+TypeScript automatically guesses types.
+
+```ts id="j0xvsh"
+let city = "Hyderabad";
+```
+
+TS understands it is string.
+
+---
+
+# 10. Classes
+
+```ts id="y14xrp"
+class Person {
+  name: string;
+
+  constructor(name: string) {
+    this.name = name;
+  }
+
+  greet() {
+    console.log("Hello " + this.name);
+  }
+}
+
+const p1 = new Person("Ram");
+p1.greet();
+```
+
+---
+
+# Important Real-World Feature
+
+# Interfaces with APIs
+
+Backend developers use this heavily.
+
+Example response:
+
+```ts id="pn0u8r"
+interface User {
+  id: number;
+  name: string;
+  email: string;
+}
+```
+
+Now API data becomes safer.
+
+---
+
+# TypeScript Errors Example
+
+```ts id="tfx86q"
+function square(num: number) {
+  return num * num;
+}
+
+square("10");
+```
+
+TypeScript immediately warns.
+
+---
+
+# Compilation Watching Mode
+
+Instead of compiling repeatedly:
+
+```bash id="r6h2oq"
+npx tsc --watch
+```
+
+Automatically recompiles on file changes.
+
+---
+
+# Important Files
+
+| File            | Purpose             |
+| --------------- | ------------------- |
+| `.ts`           | TypeScript file     |
+| `.js`           | Compiled JavaScript |
+| `tsconfig.json` | TS configuration    |
+
+---
+
+# Recommended Beginner Practice
+
+## Day 1
+
+* variables
+* types
+* functions
+
+## Day 2
+
+* arrays
+* objects
+* type aliases
+* interfaces
+
+## Day 3
+
+* classes
+* unions
+* optional chaining
+
+## Day 4
+
+* build mini projects
+
+---
+
+# Beginner Mini Projects
+
+1. Calculator
+2. Todo app
+3. Student management
+4. Expense tracker
+5. REST API with Node.js + TypeScript
+
+---
+
+# TypeScript in Real Projects
+
+Used heavily in:
+
+* Google
+* Microsoft
+* Meta
+* React apps
+* Node.js backend APIs
+* Angular
+* Next.js
+
+---
+
+# Best Way to Learn
+
+Do not memorize theory.
+
+Instead:
+
+1. write JavaScript
+2. convert it into TypeScript
+3. observe errors
+4. understand why TS helps
+
+That is the fastest learning method.
+
+---
+
+# Final Simple Definition
+
+> TypeScript is a statically typed superset of JavaScript that helps developers catch errors during development and write safer, scalable applications.
